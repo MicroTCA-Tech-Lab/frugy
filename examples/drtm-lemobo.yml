@@ -1,0 +1,43 @@
+# created with frugy 0.5.4 from "drtm-lemobo.bin"
+
+BoardInfo:
+  mfg_date_time: 2026-08-13 00:00:00
+  manufacturer: DESY
+  product_name: DRTM-LEMOBO
+  serial_number: '0004'
+  part_number: '13625'
+
+ProductInfo:
+  manufacturer: DESY
+  product_name: DRTM-LEMOBO
+  version: Rev 2.0
+  serial_number: '0004'
+  asset_tag: LEMOBO-13625
+
+MultirecordArea:
+- type: ModuleCurrentRequirements
+  current_draw: 1.0
+
+- type: Zone3InterfaceCompatibility
+  identifier_type: CLASS_ID
+  identifier_body:
+  - D1.0
+
+- type: Zone3InterfaceCompatibility
+  identifier_type: CLASS_ID
+  identifier_body:
+  - D1.1
+
+- type: Zone3InterfaceCompatibility
+  identifier_type: CLASS_ID
+  identifier_body:
+  - D1.2
+
+- type: Zone3InterfaceCompatibility
+  identifier_type: CLASS_ID
+  identifier_body:
+  - D1.3
+
+- type: Zone3InterfaceCompatibility
+  identifier_type: GUID
+  identifier_body: 0c 11 dc ff dd f9 b9 a0 d9 41 16 4d e0 1c 03 e4
