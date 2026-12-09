@@ -27,3 +27,7 @@ MultirecordArea:
   identifier_type: CLASS_ID
   identifier_body:
   - D1.1
+
+- type: Zone3InterfaceCompatibility
+  identifier_type: OEM
+  identifier_body: 3f 05 00 e1 d0 5e 10

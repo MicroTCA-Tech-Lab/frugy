@@ -41,3 +41,7 @@ MultirecordArea:
 - type: Zone3InterfaceCompatibility
   identifier_type: GUID
   identifier_body: 0c 11 dc ff dd f9 b9 a0 d9 41 16 4d e0 1c 03 e4
+
+- type: Zone3InterfaceCompatibility
+  identifier_type: OEM
+  identifier_body: 3f 05 00 e1 d0 5e 10
