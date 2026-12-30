@@ -110,6 +110,16 @@ PICMG Specification MTCA.0 R1.0, Table 3-25
 <br>
 
 
+## PowerModuleCapability
+PICMG Specification MTCA.0 R1.0, MicroTCA Power Module Capability record
+
+|Name                                    |Type                |Opt                           
+|----------------------------------------|--------------------|------------------------------|
+|`max_current_output`                    |int (u16)           |                              |
+
+<br>
+
+
 ## CarrierP2pConnectivity
 PICMG AMC.0 Specification R2.0, Table 3-13
 

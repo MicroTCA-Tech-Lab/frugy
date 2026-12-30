@@ -7,7 +7,7 @@ See LICENSE.txt for license details.
 import unittest
 from frugy.multirecords import MultirecordArea, MultirecordEntry
 from frugy.multirecords_fmc import FmcMainDefinition
-from frugy.multirecords_picmg import ModuleCurrentRequirements
+from frugy.multirecords_picmg import ModuleCurrentRequirements, PowerModuleCapability
 from frugy.multirecords_vita import ChassisAddressTable, ChassisManagerIpConnection
 
 class TestPicmg(unittest.TestCase):
@@ -16,6 +16,24 @@ class TestPicmg(unittest.TestCase):
             'current_draw': 7.5
         })
         self.assertEqual(mcr.serialize(), b'\xc0\x02\x06\x14$Z1\x00\x16\x00K')
+
+    def test_power_module_capability(self):
+        # Record of a N.A.T. NAT-PM-DC840, the last one in its FRU
+        raw = bytes.fromhex('c082079027 5a31002700 bc02')
+        area = MultirecordArea([{
+                'type': 'PowerModuleCapability',
+                'max_current_output': 70.0
+            }
+        ])
+        self.assertEqual(area.serialize(), raw)
+
+        decoded, remainder, end_of_list = MultirecordEntry.deserialize(raw)
+        self.assertEqual(remainder, b'')
+        self.assertTrue(end_of_list)
+        self.assertEqual(decoded.to_dict(), {
+            'type': 'PowerModuleCapability',
+            'max_current_output': 70.0
+        })
 
 
 class TestMultirecord(unittest.TestCase):

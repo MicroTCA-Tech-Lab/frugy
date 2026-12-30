@@ -492,6 +492,15 @@ class MtcaCarrierActivationPm(PicmgEntry):
     ]
 
 
+@picmg_multirecord(0x27)
+class PowerModuleCapability(PicmgEntry):
+    ''' PICMG Specification MTCA.0 R1.0, MicroTCA Power Module Capability record '''
+
+    _schema = [
+        ('max_current_output', FixedField, 'u16', {'div': 0.1})
+    ]
+
+
 @picmg_secondary
 class P2pPortDescriptor(FruAreaBase):
     ''' PICMG AMC.0 Specification R2.0, Table 3-15 '''
