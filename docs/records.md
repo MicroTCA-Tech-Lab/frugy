@@ -53,6 +53,7 @@
 |MtcaCarrierInformation              |PICMG Specification MTCA.0 R1.0, Table 3-16                                     |
 |PowerPolicyRecord                   |PICMG Specification MTCA.0 R1.0, Table 3-23                                     |
 |MtcaCarrierActivationPm             |PICMG Specification MTCA.0 R1.0, Table 3-25                                     |
+|PowerModuleCapability               |PICMG Specification MTCA.0 R1.0, MicroTCA Power Module Capability record        |
 |CarrierP2pConnectivity              |PICMG AMC.0 Specification R2.0, Table 3-13                                      |
 |CarrierClkP2pConnectivity           |PICMG AMC.0 Specification R2.0, Table 3-29                                      |
 |CarrierBusedConnectivity            |PICMG MicroTCA.4 Enhancements for Rear I/O and Timing R1.0, Table 3-12          |
